@@ -1,0 +1,10 @@
+{
+ "app": "INNO_Check",
+ "version": "54.3",
+ "exe_sha256": "1b495a20d0ffcb9ae40ef9fa9612dcaa64f40eaae19cab22bc86eecf150e545c",
+ "exe_size": 32994396,
+ "parts": 4,
+ "enc_sha256": "218b8cc5f14d61b67f1c2771352abe1573bb597aa3fdcb172e3cc2739c30dac0",
+ "enc_size": 32994420,
+ "built": "2026-12-16"
+}
